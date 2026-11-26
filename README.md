@@ -15,7 +15,7 @@
 
 <p>
   <a href="https://habib-zouari-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/search/results/all/?keywords=Habib%20ZOUARI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/habib-zouari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:zouarihabib.hz@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=HabibZouari&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 </p>
@@ -420,7 +420,7 @@ timeline
 
 <a href="https://habib-zouari-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-habib--zouari--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:zouarihabib.hz@gmail.com"><img src="https://img.shields.io/badge/Email-zouarihabib.hz@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/search/results/all/?keywords=Habib%20ZOUARI"><img src="https://img.shields.io/badge/LinkedIn-Habib_Zouari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/habib-zouari/"><img src="https://img.shields.io/badge/LinkedIn-Habib_Zouari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
 

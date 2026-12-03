@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,50:1e3a8a,100:7c3aed&text=Habib%20Zouari&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Artificial%20Intelligence%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20LLMs%20%E2%80%A2%20MLOps&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Habib Zouari - Artificial Intelligence Engineer"/>
 
 <a href="https://habib-zouari-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+Engineer+specializing+in+Agentic+AI%2C+LLMs+and+MLOps;Multi-agent+systems+with+LangGraph+and+MCP;RAG+and+GraphRAG+pipelines+with+cited+sources;Choosing+LLMs+by+quality%2C+latency+and+cost;From+notebook+to+Docker%2C+Kubernetes+and+CI%2FCD" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+Engineer+specializing+in+Agentic+AI%2C+LLMs+and+MLOps;AI+automation+with+LangGraph+agents+and+n8n+workflows;Multi-agent+systems+with+LangGraph+and+MCP;RAG+and+GraphRAG+pipelines+with+cited+sources;Choosing+LLMs+by+quality%2C+latency+and+cost;From+notebook+to+Docker%2C+Kubernetes+and+CI%2FCD" alt="Typing SVG"/>
 </a>
 
 <p>
@@ -41,7 +41,7 @@
 > I've shipped LLM features into real products: a **custom Rovo agent** that automates course authoring, **Claude-based
 > translation and certificate generation** chosen by benchmarking models on quality, latency and cost, **token quotas** that keep
 > AI spend under control, and an **MCP-powered CV–offer matching pipeline**. On GitHub I build open-source **multi-agent
-> platforms** with LangGraph, hybrid RAG, MCP servers, evaluation harnesses and full CI/CD.
+> platforms** with LangGraph, hybrid RAG, MCP servers, evaluation harnesses and CI/CD, plus **AI business automation** with n8n.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0f172a,50:38bdf8,100:0f172a" width="100%" alt=""/>
 
@@ -51,7 +51,7 @@
 |---|---|
 | 🧑‍💻 **Role** | Artificial Intelligence Engineer: Agentic AI · LLMs · MLOps |
 | 💼 **Experience** | AI Engineer at **Creativas** (11/2025 – 07/2026) and **Spark-IT Collaboration** (07/2025 – 11/2025), plus 3 AI internships |
-| 🧠 **Core strengths** | Multi-agent orchestration · RAG & GraphRAG · MCP · LLM evaluation & model selection · cost governance |
+| 🧠 **Core strengths** | Multi-agent orchestration · AI automation · RAG & GraphRAG · MCP · LLM evaluation & model selection · cost governance |
 | 🎓 **Education** | Data Engineering & Decision-Making Systems, **ENET'COM Sfax** (2022 – 2025) |
 | 📜 **Certifications** | Microsoft Azure AI Fundamentals · Microsoft Azure Data Fundamentals · TOEIC B2 |
 | 🌍 **Languages** | Arabic (native) · English (fluent) · French (fluent) |
@@ -63,8 +63,8 @@
 <table align="center">
 <tr>
 <td align="center" width="16%"><h2>5</h2><sub>AI roles &amp;<br/>internships</sub></td>
-<td align="center" width="16%"><h2>8</h2><sub>AI projects<br/>delivered</sub></td>
-<td align="center" width="16%"><h2>4</h2><sub>multi-agent / LLM<br/>platforms</sub></td>
+<td align="center" width="16%"><h2>9</h2><sub>AI projects<br/>delivered</sub></td>
+<td align="center" width="16%"><h2>4</h2><sub>open-source<br/>agent platforms</sub></td>
 <td align="center" width="16%"><h2>96%</h2><sub>visa model<br/>accuracy</sub></td>
 <td align="center" width="16%"><h2>93%</h2><sub>emotion CNN<br/>accuracy</sub></td>
 <td align="center" width="16%"><h2>3</h2><sub>languages<br/>AR · EN · FR</sub></td>
@@ -133,6 +133,33 @@ An AI system to optimize agricultural practices: prompt engineering and **LLM fi
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0f172a,50:38bdf8,100:0f172a" width="100%" alt=""/>
 
 ## 🚀 Open-source projects
+
+<table>
+<tr>
+<td valign="top">
+
+### ⚙️ [Nexus AI: Business Automation & Intelligence Platform](https://github.com/HabibZouari/AI-Business-Automation-Platform) &nbsp; `LATEST`
+
+A self-hosted platform where **AI agents** read emails, documents and operational data, then act through
+**n8n workflows**. Sensitive actions stop at a **human approval checkpoint**.
+
+- **LangGraph** agents with permission-checked tools, RAG on **pgvector**, and Postgres checkpoints to resume runs
+- **n8n workflow pack**: email intake, document approval routing, scheduled reports, event alerts, error handling
+- **Business intelligence**: KPIs, anomaly detection and AI-written reports from real application data
+- **Security**: role-based access, encrypted credentials, signed webhooks, prompt-injection handling, audit log
+- 66 backend tests against real PostgreSQL and Redis, run in CI; works with OpenAI or a local **Ollama** model
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery_%2B_Redis-37814A?style=flat-square&logo=celery&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -282,6 +309,9 @@ mindmap
       Tool Calling
       MCP
       Rovo Agents
+    AI Automation
+      n8n Workflows
+      Human Approval
     Retrieval
       RAG
       GraphRAG
@@ -309,13 +339,14 @@ mindmap
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,r,scala,php,js,html,css,react,fastapi,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,aws,githubactions,postgres,mysql,mongodb,redis,sqlite,kafka,hadoop,prometheus,grafana,git,vscode&perline=10" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,r,scala,php,js,ts,tailwind,html,css,react,fastapi,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,aws,githubactions,postgres,mysql,mongodb,redis,sqlite,kafka,hadoop,prometheus,grafana,git,vscode&perline=10" alt="Tech stack icons"/>
 
 <br/><br/>
 
 **LLMs and agents**<br/>
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Rovo](https://img.shields.io/badge/Rovo_Agents-0052CC?style=for-the-badge&logo=atlassian&logoColor=white)
@@ -375,7 +406,7 @@ timeline
     2023 : AI Intern at Artibedded Safaqis : LLM fine-tuning for agriculture
     2024 : Facial emotion recognition CNN (93%) : AI/NLP Intern at Djagora Foundation : MLOps visa prediction pipeline (96%)
     2025 : End-of-studies internship at Spark-IT : AI Engineer at Spark-IT : AI Engineer at Creativas
-    2026 : Rovo agent and Claude-based features at Creativas : Open-source multi-agent platforms
+    2026 : Rovo agent and Claude-based features at Creativas : Open-source multi-agent and AI automation platforms
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0f172a,50:38bdf8,100:0f172a" width="100%" alt=""/>
@@ -409,6 +440,7 @@ timeline
 - **Human-in-the-loop** approval with LangGraph interrupts
 - Keeping LLM spend under control with **token estimation and quotas**
 - Exposing tools to AI clients with **MCP servers**
+- Connecting AI agents to **n8n workflows** with human approval in the loop
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0f172a,50:38bdf8,100:0f172a" width="100%" alt=""/>
 

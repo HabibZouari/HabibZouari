@@ -402,7 +402,7 @@ flowchart LR
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🗺️ Skills map
+## 🧭 Skills map
 
 ```mermaid
 mindmap

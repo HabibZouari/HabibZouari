@@ -455,7 +455,7 @@ mindmap
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,r,scala,php,js,ts,tailwind,html,css,react,nextjs,fastapi,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,jenkins,ansible,terraform,aws,githubactions,postgres,mysql,mongodb,redis,sqlite,kafka,hadoop,prometheus,grafana,git,vscode&perline=12" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,r,scala,php,js,ts,tailwind,html,css,react,nextjs,fastapi,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,jenkins,ansible,terraform,aws,githubactions,postgres,mysql,mongodb,redis,sqlite,kafka,prometheus,grafana,git,vscode&perline=12" alt="Tech stack icons"/>
 
 <br/><br/>
 
@@ -498,7 +498,7 @@ mindmap
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 **Data engineering**<br/>
-![DuckDB](https://img.shields.io/badge/DuckDB-33312E?style=for-the-badge&logo=duckdb&logoColor=FFF000) ![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white) ![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=for-the-badge) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![OpenLineage](https://img.shields.io/badge/OpenLineage-334155?style=for-the-badge)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![DuckDB](https://img.shields.io/badge/DuckDB-33312E?style=for-the-badge&logo=duckdb&logoColor=FFF000) ![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white) ![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=for-the-badge) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![OpenLineage](https://img.shields.io/badge/OpenLineage-334155?style=for-the-badge)
 
 **DevOps and observability**<br/>
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) ![Harbor](https://img.shields.io/badge/Harbor-60B932?style=for-the-badge&logo=harbor&logoColor=white) ![OpenTofu](https://img.shields.io/badge/OpenTofu-B8860B?style=for-the-badge&logo=opentofu&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-1A1918?style=for-the-badge&logo=ansible&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white) ![Loki / Jaeger](https://img.shields.io/badge/Loki%20%2F%20Jaeger-F46800?style=for-the-badge) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
